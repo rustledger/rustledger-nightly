@@ -70,6 +70,43 @@ or use the GitHub CLI:
 gh release download nightly-2026-12-05 -R rustledger/rustledger-nightly -p '*x86_64-unknown-linux-gnu.tar.gz'
 ```
 
+## Nix
+
+This repository is a Nix flake of the newest nightly's prebuilt binaries
+(`rledger`, `rledger-lsp`, `ag-rledger`, with shell completions), for
+`x86_64-linux`, `aarch64-linux` (the static musl builds, which run on NixOS
+unpatched), `x86_64-darwin` and `aarch64-darwin`:
+
+```bash
+nix run github:rustledger/rustledger-nightly -- --version
+nix run github:rustledger/rustledger-nightly#rledger-lsp -- --version
+nix profile install github:rustledger/rustledger-nightly
+```
+
+Or add the overlay, which provides `pkgs.rustledger-nightly`:
+
+```nix
+# flake.nix
+inputs.rustledger-nightly.url = "github:rustledger/rustledger-nightly";
+
+# a NixOS or home-manager module
+{ inputs, pkgs, ... }: {
+  nixpkgs.overlays = [ inputs.rustledger-nightly.overlays.default ];
+  environment.systemPackages = [ pkgs.rustledger-nightly ];
+}
+```
+
+The flake tracks the newest nightly: after each one is published, the
+workflow commits `nightly.json` here, naming the night's dated tag and each
+archive's hash (from `SHA256SUMS`), so `nix flake update` moves you to the
+newest build. To stay on one night, pin a commit of this repository:
+`github:rustledger/rustledger-nightly/<commit>`. A pinned night only
+downloads while its release is among the newest 14 kept here (once it has
+been fetched, it stays in your Nix store).
+
+To build from source instead, use the main repository's flake:
+`nix run github:rustledger/rustledger`.
+
 ## Verify
 
 `SHA256SUMS` covers every asset (above). Every asset, and every binary inside

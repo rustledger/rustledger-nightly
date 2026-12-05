@@ -1,0 +1,23 @@
+{
+  "assets": {
+    "aarch64-darwin": {
+      "hash": "sha256-AOn6J8P37ZwSf7ttMF8MJ6OH70eoBF8ua85/UM4z5pg=",
+      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-05/rustledger-nightly-aarch64-apple-darwin.tar.gz"
+    },
+    "aarch64-linux": {
+      "hash": "sha256-IFgmmzGP2NOWOA0rFB0DzfH8k3vWm7ynmyhlyZJLo+4=",
+      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-05/rustledger-nightly-aarch64-unknown-linux-musl.tar.gz"
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-ahr00+FKjWhgAxXrEUwl3NPgo44Z2nswp0hNCyep83w=",
+      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-05/rustledger-nightly-x86_64-apple-darwin.tar.gz"
+    },
+    "x86_64-linux": {
+      "hash": "sha256-NI4l+SxKvVasIwzoSZtFdLZ+NxlYhYngaH+1NreMGPw=",
+      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-05/rustledger-nightly-x86_64-unknown-linux-musl.tar.gz"
+    }
+  },
+  "sha": "8987957cfc0e6f9fa0a3a0e41f7c4b1b61492039",
+  "tag": "nightly-2026-12-05",
+  "version": "0.24.0-nightly.20261205+8987957cfc"
+}
