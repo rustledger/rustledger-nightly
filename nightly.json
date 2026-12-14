@@ -1,23 +1,23 @@
 {
   "assets": {
     "aarch64-darwin": {
-      "hash": "sha256-m+a2KCM9qtYdZs9tUQgh1GHZQSDbsnw1el3R26xh2Gw=",
-      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-13/rustledger-nightly-aarch64-apple-darwin.tar.gz"
+      "hash": "sha256-l9MD7z8JtTd6u3DPI9CXrGqYBypuHt2V+bU6dJriw8M=",
+      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-14/rustledger-nightly-aarch64-apple-darwin.tar.gz"
     },
     "aarch64-linux": {
-      "hash": "sha256-C+qZLcbKq9tTy/MZBalXlRc1e5a1v0pzH1G6wF8QFaE=",
-      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-13/rustledger-nightly-aarch64-unknown-linux-musl.tar.gz"
+      "hash": "sha256-0AqfXw8AbruoZMOgqnihTPDcWN4Gmm98VfepiuqcB0E=",
+      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-14/rustledger-nightly-aarch64-unknown-linux-musl.tar.gz"
     },
     "x86_64-darwin": {
-      "hash": "sha256-SKj78SUS606gJ5NbyuUAVAO67RJIm8zKJhdIgjjQLig=",
-      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-13/rustledger-nightly-x86_64-apple-darwin.tar.gz"
+      "hash": "sha256-K5KrjYkB/Xkb/xVmI4A/ERtKkj7zhC82jhbdp1uVHo0=",
+      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-14/rustledger-nightly-x86_64-apple-darwin.tar.gz"
     },
     "x86_64-linux": {
-      "hash": "sha256-srlvCmqsFb5vis8xMjqMjsydQQ9ScYJi4PunGvXGQnw=",
-      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-13/rustledger-nightly-x86_64-unknown-linux-musl.tar.gz"
+      "hash": "sha256-u67ny7aLyQlJoVb8XO2x8gTR4Lue0sJjIwnKXHoK57Q=",
+      "url": "https://github.com/rustledger/rustledger-nightly/releases/download/nightly-2026-12-14/rustledger-nightly-x86_64-unknown-linux-musl.tar.gz"
     }
   },
-  "sha": "195ad3c311f6c1e51b2f4e82f7648bdfedf0a8cc",
-  "tag": "nightly-2026-12-13",
-  "version": "0.25.0-nightly.20261213+195ad3c311"
+  "sha": "8c06823b06b73eedb7115ba9382954692e27fa5b",
+  "tag": "nightly-2026-12-14",
+  "version": "0.25.0-nightly.20261214+8c06823b06"
 }
